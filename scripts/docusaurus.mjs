@@ -15,7 +15,7 @@ if (options.some(option => /^--out-dir(?:=|$)/.test(option))) {
 const env = {...process.env};
 if (options.includes('--owner') && options.includes('--public')) throw new Error('The owner build is never public.');
 if (options.includes('--owner')) env.WRIMO_DOCS_OWNER = '1';
-// --public: the indexed production build of docs.wrimo.co (D-41). It never combines with the owner or embedded build.
+// --public: the indexed production build of docs.wrimo.co (the approved standalone release). It never combines with the owner or embedded build.
 if (options.includes('--public')) {
   if (env.WRIMO_DOCS_OWNER === '1' || env.WRIMO_DOCS_BASE_URL === '/docs/') throw new Error('Only the standalone public-safe build can be public.');
   env.WRIMO_DOCS_PUBLIC = '1';

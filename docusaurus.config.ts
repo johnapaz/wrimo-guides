@@ -5,7 +5,7 @@ import noInternalLinks from './src/remark/no-internal-links.mjs';
 import {editUrl} from './source-repository.mjs';
 
 // Canonical address; hosting and public release are separate operator decisions.
-// Public mode is only for the standalone production release of docs.wrimo.co (D-41). Previews, the owner build and the
+// Public mode is only for the standalone production release of docs.wrimo.co (the approved standalone release). Previews, the owner build and the
 // copy embedded in the app under /docs/ stay noindex, so search engines see one canonical site.
 const publicRelease = process.env.WRIMO_DOCS_PUBLIC === '1' && process.env.WRIMO_DOCS_OWNER !== '1' &&
   process.env.WRIMO_DOCS_BASE_URL !== '/docs/';

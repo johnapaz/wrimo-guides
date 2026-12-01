@@ -32,3 +32,6 @@
 @media (max-width: 996px) {
   .wrimo-docs-search-navbar .wrimo-docs-search input { width: 8rem; }
 }
+
+/* Keep documentation screenshots proportional when their HTML dimensions exceed the viewport. */
+.markdown img { height: auto; }
