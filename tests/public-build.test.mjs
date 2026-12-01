@@ -1,4 +1,4 @@
-// The public production build of docs.wrimo.co (D-41): indexed, rights footer, problem reports and cookieless
+// The public production build of docs.wrimo.co (the approved standalone release): indexed, rights footer, problem reports and cookieless
 // Cloudflare Web Analytics allowed. Every other build stays noindex. Run after `npm run build:public`.
 import test from 'node:test';
 import assert from 'node:assert/strict';
