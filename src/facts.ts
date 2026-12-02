@@ -70,5 +70,5 @@ export const usageEvents = [
   'project_create', 'project_open', 'project_close', 'project_rename', 'welcome_route', 'writing_resume', 'backup_destination',
   'backup_space', 'chapter_create', 'chapter_select', 'chapter_rename', 'outline_jump', 'format_use', 'sidebar_toggle',
   'sidebar_resize', 'focus_toggle', 'account_toggle', 'tools_toggle', 'zoom_change', 'appearance_change', 'skin_change',
-  'protection_details', 'save_request', 'local_save', 'backup', 'recovery', 'project_export', 'writing_activity',
+  'protection_details', 'save_request', 'local_save', 'backup', 'recovery', 'writing_import', 'project_export', 'writing_activity',
 ] as const;
