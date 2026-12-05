@@ -2,7 +2,7 @@
 title: Limitations
 ---
 
-import {product, ui, backupLimitLabel, signInIdleMonths} from '@site/src/facts';
+import {product, ui, feature, backupLimitLabel, signInIdleMonths} from '@site/src/facts';
 
 This is an early version of {product.name}. Keep another copy of important writing.
 
@@ -10,6 +10,7 @@ This is an early version of {product.name}. Keep another copy of important writi
 
 - **The browser app needs internet to open.** There is no offline startup for this version.
 - **GitHub backup is manual.** Choose **{ui.backUp}**; local saves do not trigger uploads.
+- **GitHub backup holds chapters, not Notes.** Notes are saved only in this browser. To keep a copy of them elsewhere, make a [backup file](./backup-files.mdx).
 - **No automatic merge or sync.** Changes made elsewhere can block a new backup rather than overwrite remote work.
 - **One project per private backup space on GitHub.** WriMo can create the space for you, or you can choose an existing private repository that WriMo's GitHub App can access.
 - **Online backup size limit: {backupLimitLabel}** for the serialized Project. This is a technical bound, not a commercial quota. If a Project exceeds it, keep writing and [download the saved draft](./export.mdx) rather than removing work. The download excludes history and pending edits.
@@ -26,7 +27,7 @@ Drafts you start while signed out are kept apart from your account's drafts. Aft
 - Automatic backup, automatic retry, or conflict merging between devices
 - In-app project or chapter deletion and chapter rearrangement
 - Restoring older GitHub versions or creating named checkpoints in WriMo
-- A dedicated notes workspace
-- Importing Word, PDF or other manuscript formats; supported WriMo current-state JSON can be recovered from a file
+- Importing PDF, RTF, Markdown or other formats; [Import writing](./import.mdx) reads TXT and DOCX only
+- A PDF Publication of Chinese, Japanese or Korean text, emoji or right-to-left scripts; make a DOCX instead
 
-**{ui.exportState}** downloads only the current locally saved project, without history or unsaved edits. Read [Export](./export.mdx) and [Privacy and data ownership](./privacy-and-ownership.mdx) for the relevant limits.
+**{ui.exportState}** downloads only the current locally saved project, without history, unsaved edits or Notes. A [backup file](./backup-files.mdx) includes Notes. A [Publication](./publication.mdx) is a file to read or share, not a backup. Read [Export](./export.mdx) and [Privacy and data ownership](./privacy-and-ownership.mdx) for the relevant limits.

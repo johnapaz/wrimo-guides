@@ -2,9 +2,15 @@
 title: Recover a project
 ---
 
-import {ui, status} from '@site/src/facts';
+import {ui, status, feature} from '@site/src/facts';
 
-Recovery restores the most recent `project.json` that was [backed up to GitHub](./saving-and-backup.mdx#backing-up-to-github). It cannot retrieve edits that stayed only in another browser.
+There are three ways to bring writing back into a browser:
+
+- **From GitHub:** the most recent `project.json` that was [backed up to GitHub](./saving-and-backup.mdx#backing-up-to-github). It holds chapters and Publications, not Notes.
+- **From a backup file:** a library or Project, with its Notes, from a file you made with **{feature.backUpToFile}**. See [Restore from a backup file](./backup-files.mdx#look-inside-a-backup-file).
+- **From a saved-draft file:** one Project from a file you downloaded with **{ui.exportState}**. See below.
+
+None of them can retrieve edits that stayed only in another browser.
 
 ## Restore from GitHub
 
@@ -26,6 +32,6 @@ On the Projects page, open **{ui.connectOrRecover}**, then under **{ui.fromSaved
 
 This restores only the saved revision in the file, without Git history or edits that were pending when it was downloaded. Keep the original file. See [Export](./export.mdx) for the file-recovery safety limit.
 
-If the only copy was in a cleared browser profile or a device you no longer have, and there is no remote backup or saved-draft file, **WriMo has no server-side draft to restore**.
+If the only copy was in a cleared browser profile or a device you no longer have, and there is no GitHub backup, backup file or saved-draft file, **WriMo has no server-side draft to restore**.
 
 For access errors, missing backups or failed saves, see [Troubleshooting](./troubleshooting.mdx).

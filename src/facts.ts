@@ -51,6 +51,56 @@ export const ui = {
   localProjects: 'Local projects',
 } as const;
 
+// Labels for Notes, Context, Search, backup files, Import, Publication and Settings (0.1.2.2 and 0.1.3). Each is checked
+// against the file the application repository's check names for it.
+export const feature = {
+  quickNote: '+ Note',
+  notes: 'Notes',
+  notesHome: 'Notes home',
+  recentNotes: 'Recent notes',
+  allNotes: 'All Notes',
+  noProject: 'No project',
+  compost: 'Compost',
+  reactivate: 'Reactivate',
+  moveToTrash: 'Move to Trash',
+  restoreNote: 'Restore',
+  destroyNote: 'Destroy…',
+  context: 'Context',
+  outline: 'Outline',
+  goTo: 'Go to',
+  returnToWriting: 'Return to writing',
+  search: 'Search',
+  searchEverywhere: 'Search everywhere',
+  exactMatch: 'Exact match only',
+  openInContext: 'Open in Context',
+  openInWriting: 'Open in writing',
+  rememberChoice: 'Remember my choice',
+  goToInWriting: 'Go to in writing',
+  backUpToFile: 'Back up to a file',
+  makeBackupFile: 'Make backup file',
+  includeTrash: 'Include Trash',
+  chooseBackupFile: 'Choose a backup file',
+  earlierRestores: 'Earlier restores',
+  reviewUndo: 'Review Undo',
+  importWriting: 'Import writing',
+  chooseImportFile: 'Choose writing file (TXT or DOCX, up to 10 MB)', reviewImport: 'Review structure and changes',
+  keepAsOneDocument: 'Keep as one document',
+  publication: 'Publication',
+  preview: 'Preview',
+  saveNamedPublication: 'Save as a named Publication',
+  switchToDocx: 'Switch to DOCX',
+  settings: 'Settings',
+  moreFormatting: 'More formatting',
+  allSettings: 'All settings',
+  savePreset: 'Save current settings as a preset…',
+  saveSettingsFile: 'Save a settings file',
+  openSettingsFile: 'Open a settings file',
+  applyTicked: 'Apply ticked items',
+  resetAll: 'Reset all settings…',
+  onThisDeviceOnly: 'On this device only',
+  yourDefault: 'Your default in this browser',
+} as const;
+
 // GitHub sign-in renews itself while you keep using WriMo; it ends after this many months
 // without use. Checked against web/github-session.ts (GitHub's documented refresh-token lifetime).
 export const signInIdleMonths = 6;
@@ -61,6 +111,9 @@ export const autosaveMs = 500;
 // Largest backup in bytes. Checked against MAX_BACKUP_BYTES in web/backup-format.ts.
 export const backupLimitBytes = 5_000_000;
 export const backupLimitLabel = `${backupLimitBytes / 1_000_000} MB`;
+// Largest backup file WriMo makes or reads (Back up to a file). Checked against MAX_BACKUP_FILE_BYTES in the app.
+export const backupFileLimitBytes = 10_000_000;
+export const backupFileLimitLabel = `${backupFileLimitBytes / 1_000_000} MB`;
 
 // Usage event names, in app order. Checked against the keys of usageRules in src/usage.ts.
 export const usageEvents = [

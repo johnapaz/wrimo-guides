@@ -1,0 +1,44 @@
+---
+title: Import writing
+description: Bring a TXT or Word document into WriMo as Chapters or Notes, after you review how it will be split.
+---
+
+import {feature} from '@site/src/facts';
+
+Import brings writing you started elsewhere into WriMo. You review how WriMo plans to split the file before anything is added, and your original file is never changed.
+
+## Start an import
+
+Open **{feature.importWriting}** from the Projects page, or from the **···** menu in the formatting row while you're writing. Then:
+
+1. Choose **{feature.chooseImportFile}**. WriMo reads plain text (TXT, in UTF-8) and Word documents (DOCX).
+2. Choose **Import as**: **Chapters** or **Notes**.
+3. Choose where it goes. Chapters go into a new Project or are added after the chapters of an existing one. Notes go into a Project or into **{feature.noProject}**.
+
+Nothing is saved yet.
+
+## Review the structure
+
+**{feature.reviewImport}** shows how WriMo plans to split the file:
+
+- In a Word document, paragraphs styled as headings start new chapters, and WriMo says which boundaries it recognized from styles.
+- In plain text, WriMo looks for chapter-like lines and says the boundaries are its guess.
+
+You can fix what it got wrong before you import:
+
+- Rename items and change their order.
+- Split a paragraph into two items, or join an item to the one before it.
+- Mark a paragraph as a heading (levels 1 to 3) or as body text.
+- Choose **{feature.keepAsOneDocument}** to undo your structure changes and bring the file in as one piece.
+
+The review also lists formatting that WriMo can't keep from the file, so you know what changes before you confirm. Each item shows which paragraph of the source it came from.
+
+## Confirm
+
+Tick the box that confirms the destination and that you've reviewed the changes, then import.
+
+- Importing Chapters never replaces chapters that are already there.
+- Importing Notes creates only new Notes. Your existing Notes and chapters stay as they were.
+- If the import fails, your original file and your saved writing stay as they were.
+
+Imported Notes behave like any other Note: you can compost them, move them to Trash and include them in a [backup file](backup-files.mdx). To bring in both chapters and Notes from different files, import each one separately.

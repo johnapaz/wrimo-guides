@@ -2,7 +2,7 @@
 title: Troubleshooting
 ---
 
-import {ui, status} from '@site/src/facts';
+import {ui, status, feature} from '@site/src/facts';
 
 If writing seems at risk, keep the editor open and check its save label before trying anything that clears site data or changes browser profiles.
 
@@ -20,7 +20,7 @@ If you see **{status.saveFailed}**, leave the tab open, open the save and backup
 - If GitHub sign-in is cancelled, expires or doesn't finish, WriMo returns you to your writing with a notice saying nothing was backed up. Choose **{ui.tryGitHubAgain}** when you're ready; your writing stays saved on this device either way.
 - Sign in again if your GitHub session expired. Make sure you can access the repository and that it is private and available to WriMo's GitHub App.
 - If the remote project changed, don't repeatedly attempt to overwrite it. [Read the recovery guidance](./recovery.mdx#when-versions-differ); WriMo can't merge versions.
-- If the backup is too large, it must fit within the [current limit](./limitations.mdx#before-you-rely-on-wrimo). Your saved local draft remains available; reduce its size before trying again.
+- If the backup is too large, it must fit within the [current limit](./limitations.mdx#before-you-rely-on-wrimo). Your saved local draft remains available. Keep writing, and keep a copy with a [backup file](./backup-files.mdx) instead of cutting work to fit.
 
 A failed or uncertain upload does not mean the GitHub copy is current. Check for **{status.backedUp}** before relying on it. You can retry **{ui.backUp}** after resolving the error.
 
@@ -31,6 +31,29 @@ Enter the exact `owner/repository` for the connected project and verify the repo
 ## The site won't open offline
 
 WriMo's browser version needs an internet connection to start. Local storage does not make the site an offline-installable app. See [Limitations](./limitations.mdx).
+
+## A Note didn't save
+
+If a Note says it isn't saved, keep its text on screen and choose **Try again**. If the Note changed in another tab, WriMo doesn't overwrite it; reopen the Note to see the latest version. If Notes can't open at all in this browser, the **{feature.notes}** button says so, and your chapters keep saving as usual.
+
+## Search doesn't find something
+
+- Check the scope. **This Project** doesn't look in Notes or other Projects; choose **{feature.searchEverywhere}**.
+- Search doesn't look at Notes in Trash. [Restore the Note](./notes.mdx#trash) to search it.
+- Search matches chapter and Note text, not titles on their own.
+- If **{feature.exactMatch}** is ticked, a misspelling won't match. Untick it to find near spellings.
+
+## A backup file or settings file won't open
+
+WriMo checks a file before it changes anything, and says why it refused one. It refuses a file that's too large, isn't the kind it expects, is cut short, or was made by a newer version of WriMo. Nothing changes on your device. If only some items in a backup file are damaged, the rest can still be restored.
+
+## I can't find a file WriMo made
+
+After a backup file, Publication or saved draft is made, WriMo hands it to your browser. It can't see whether the download finished. Check your browser's downloads list and your Downloads folder. If it isn't there, make the file again.
+
+## The PDF won't make
+
+If the preview lists characters the PDF can't set, choose **{feature.switchToDocx}** to keep them in a Word document, or change the writing. If your writing changed since the preview, choose **{feature.preview}** again before making the file.
 
 ## The export seems out of date
 

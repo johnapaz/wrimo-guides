@@ -1,0 +1,61 @@
+---
+title: Settings
+description: Change how WriMo looks and works, try a preset before applying it, give one Project its own look, and carry your settings to another browser.
+---
+
+import {feature} from '@site/src/facts';
+
+Settings collects WriMo's preferences in one searchable list. Changing a setting never changes your writing, Notes, Publications or backups.
+
+## Open Settings
+
+Use any of these:
+
+- Press Ctrl+, (⌘, on a Mac).
+- Open the **···** menu in the formatting row (**{feature.moreFormatting}**) and choose **{feature.settings}**.
+- Open **Appearance** and choose **{feature.allSettings}**.
+
+Settings groups its list into Appearance, Workspace, Search and Notes. Type in its search box to find a setting by name or by a plain word such as "dark", "typo" or "trash". Closing Settings puts you back where you were writing.
+
+## What you can change
+
+- **Color scheme:** use your device setting, or always light or dark.
+- **Writing desk skin:** the look of the page. WriMo offers Writing desk, Floral, Bamboo, Magpie and Island.
+- **Formatting toolbar:** show or hide the formatting row.
+- **How Search matches words:** also find near spellings, or exact matches only.
+- **Where search results open:** ask each time, in Context or in your writing.
+- **How long Trash keeps Notes:** 30, 60 or 90 days, or until you destroy them.
+
+If your device asks for more contrast, WriMo darkens secondary text in every skin. There's no separate switch for it in WriMo.
+
+## Where a setting applies
+
+Each setting says where it applies:
+
+- **{feature.onThisDeviceOnly}:** this browser on this device, for example the color scheme.
+- **{feature.yourDefault}:** your starting point in this browser, used by every Project that doesn't have its own choice.
+- **Only this Project:** the skin can differ for one Project. Pick it while that Project is open.
+
+A Project follows your default until you give it its own choice. **Use my default** removes that Project's choice. **Restore WriMo default** puts your own default back to WriMo's. Neither one touches the other.
+
+## Presets
+
+Presets sit at the top of Settings: WriMo default, Quiet page, Night desk, Garden and Research.
+
+1. Choose **{feature.preview}** on a preset. The page changes at once, and Settings lists each change. Nothing is saved yet.
+2. Choose **Apply** to keep it, or **Cancel** to put everything back.
+
+A preset changes your settings once. Change anything afterwards and the preset doesn't come back. With a Project open, you can tick the box to use the preset's skin for that Project only. Your other Projects keep theirs.
+
+To keep your current settings under a name, choose **{feature.savePreset}** WriMo refuses a name you already use rather than replace that preset. Deleting one of your presets changes no setting.
+
+## Move settings to another browser
+
+- **{feature.saveSettingsFile}** downloads a small file with your defaults and presets. Tick the box to include this device's settings too. The file never holds writing, Notes, Projects or account details.
+- **{feature.openSettingsFile}** reads such a file and lists each change with a tick box. Nothing changes until you choose **{feature.applyTicked}**. Settings that came from another device start unticked. If a preset's name is already taken, it comes in with "(imported)" after it.
+
+WriMo refuses a file that isn't a settings file, one larger than 64 KB, or one made by a newer version of WriMo, and says why.
+
+## Reset
+
+Each group has its own reset button, such as **Reset Appearance…**, and **{feature.resetAll}** covers everything. Both list what would change before anything is saved. Clearing the open Project's own choices is a separate tick. Other Projects keep their choices. A reset doesn't change how long Trash keeps Notes.

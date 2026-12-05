@@ -2,7 +2,7 @@
 title: Saving and backup
 ---
 
-import {status, ui, autosaveMs, backupLimitLabel} from '@site/src/facts';
+import {status, ui, feature, autosaveMs, backupLimitLabel} from '@site/src/facts';
 import SaveStates from './_partials/_save-states.mdx';
 
 WriMo treats unsaved edits, browser saves and GitHub backups as separate states. A successful local save is **not** a remote backup.
@@ -35,4 +35,15 @@ If the connection or sign-in fails, WriMo keeps the saved local draft. If GitHub
 
 The serialized backup is limited to {backupLimitLabel} per project. Oversized work stays in local storage; use [Export](./export.mdx) to keep a saved-draft file instead of removing writing to fit. File recovery has its own documented safety bound and excludes history. An uncertain upload can be retried; confirm the status in the save and backup details before relying on GitHub.
 
-For steps on another browser, see [Recovery](./recovery.mdx). For an independent downloadable copy, see [Export](./export.mdx). If a save or backup gets stuck, see [Troubleshooting](./troubleshooting.mdx).
+## What each kind of copy holds
+
+| Copy | Chapters | Notes | Publications |
+| --- | --- | --- | --- |
+| Saved in this browser | Yes | Yes | Yes |
+| GitHub backup | Yes | No | Yes |
+| [Backup file](./backup-files.mdx) | Yes | Yes | Yes |
+| [Saved-draft download](./export.mdx) | Yes | No | Yes |
+
+Notes are saved in this browser as you write them, the same way chapters are. GitHub backup doesn't include them, so use **{feature.backUpToFile}** on the Projects page to keep a copy of your Notes somewhere else.
+
+For steps on another browser, see [Recovery](./recovery.mdx). For an independent downloadable copy, see [Back up to a file](./backup-files.mdx) and [Export](./export.mdx). If a save or backup gets stuck, see [Troubleshooting](./troubleshooting.mdx).

@@ -1,0 +1,58 @@
+---
+title: Back up to a file
+description: Save your whole library or one Project, with its Notes, in a file you keep, and restore from it without replacing your writing here.
+---
+
+import {ui, feature, backupFileLimitLabel} from '@site/src/facts';
+
+A backup file is a copy of your Projects and Notes that you keep wherever you like: a folder, a USB drive or a cloud drive. It's the only way to keep a copy of your Notes outside this browser, because GitHub backup holds chapters only.
+
+You'll find **{feature.backUpToFile}** on the Projects page.
+
+## Make a backup file
+
+1. Open **{feature.backUpToFile}** on the Projects page.
+2. Under **What to back up**, choose **Entire library** or **One Project**, and pick the Project.
+3. Leave **{feature.includeTrash}** ticked to keep Notes in Trash in the file, or untick it to leave them out. Composted Notes are always included.
+4. Check the summary of what the file contains and doesn't contain, then choose **{feature.makeBackupFile}**.
+
+Save your writing first. WriMo won't make a file while a change is still unsaved, so a backup never holds half a change.
+
+When the file is ready, WriMo says it was handed to your browser. WriMo can't see whether the download finished or where it went, so check your Downloads folder and move the file somewhere safe. After you edit again, the status shows that your last file is out of date.
+
+## What a backup file holds
+
+- **One Project:** that Project's chapters and Publications, and the Notes that belong to it. It never includes Notes from other Projects or Notes with no Project, so you can share it without sharing unrelated writing.
+- **Entire library:** every Project on this device for your account and every Note, including Notes with no Project.
+- **Never included:** earlier versions, sign-in details, GitHub connections, usage data, and your cursor or scroll position.
+
+A file can be up to {backupFileLimitLabel}.
+
+## Look inside a backup file
+
+Under **Open a backup file**, choose **{feature.chooseBackupFile}**. WriMo checks the file and shows what it holds. Opening a file changes nothing.
+
+Each item in the preview is labelled:
+
+- **Not on this device:** ticked, ready to restore.
+- **Matches your writing here:** nothing to do. A matching Note stays as one Note.
+- **Differs from your writing here:** unticked. Tick it to recover the file's version as a separate copy. Your version stays as it is.
+- **Damaged and skipped:** WriMo can't restore this item, and it says why.
+
+WriMo refuses a file that's too large, isn't a WriMo backup, is cut short, or was made by a newer version of WriMo. It says that nothing was changed. If one item is damaged, the rest can still be restored. A [saved-draft download](./export.mdx) opens here too, for a look inside. To restore one, use **{ui.connectOrRecover}** on the Projects page.
+
+## Restore
+
+Choose **{feature.restoreNote}** under the preview. The button counts the items you ticked, and WriMo writes only those.
+
+- A recovered Project copy has "(backup copy)" at the end of its title.
+- A Note restored to Trash starts a new Trash period from your current setting.
+- A Note keeps its link to its Project, even when that Project isn't on this device yet.
+
+If a restore stops partway, the items already written stay, and the receipt shows what happened.
+
+## Earlier restores and Undo
+
+Each restore keeps a receipt on this device. Find them under **{feature.earlierRestores}**.
+
+Choose **{feature.reviewUndo}** to see what a restore added and remove it. WriMo removes only items that are still exactly as the restore left them. It keeps anything you've edited, moved, composted or trashed since, any Project that one of your Notes still links to, and any Project you've since backed up to GitHub. It tells you what it kept and why.
