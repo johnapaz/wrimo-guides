@@ -1,0 +1,52 @@
+---
+title: Context and Search
+description: Open your Notes and outline beside the chapter, search your writing, and get back to the exact spot you left.
+---
+
+import {feature} from '@site/src/facts';
+
+Context opens a panel beside your chapter, so you can check a Note or the outline without losing your place. Search finds words in your Projects and Notes, and its results open in Context too.
+
+## Open Context
+
+Choose **{feature.context}** in the writing controls. Opening it changes nothing in your manuscript. The panel has three views:
+
+- **{feature.notes}:** the Notes of this Project, or **{feature.allNotes}**. Composted Notes are marked. Open a Note to edit it right there, with the same saving as the Notes home.
+- **{feature.outline}:** your chapters in order and the headings inside them. Choose **{feature.goTo}** to move the manuscript to a chapter or heading. Nothing else in Context moves your writing.
+- **{feature.search}:** see the next section.
+
+**Back** steps through what you opened in Context. **{feature.returnToWriting}**, or Escape, closes the panel and puts you back in the chapter.
+
+On a wide screen, Context sits beside the writing. On a narrower screen, Context and the chapter take turns: opening Context shows the panel, and **{feature.goTo}** or **{feature.returnToWriting}** brings the chapter back.
+
+## Return to the right place
+
+When Context closes, WriMo puts you back where you were, with the same selection and scroll. If that spot no longer exists, you land at the start of the chapter, and a notice says so. If the chapter or Project is gone, you go to the Projects page instead. WriMo never drops you in a different chapter.
+
+If a Note can't be saved when you leave it, Context says so and keeps its text.
+
+## Search
+
+Choose **{feature.search}** in the writing controls. Search opens in Context and looks in **This Project**. Use **In** to switch to:
+
+- **{feature.notes}:** every Note, including Notes with no Project.
+- **Everywhere:** every Project and Note on this device for your account.
+
+Search ignores case and accents. It also finds words that are a letter or two off, so a typo doesn't hide a match, and it labels those results as approximate. Tick **{feature.exactMatch}** to turn that off.
+
+Each result shows where it is and a short passage with the match highlighted. Search looks at chapter text and Note text. It doesn't search Notes in Trash.
+
+If nothing matches, Search says which scope it searched and offers **{feature.searchEverywhere}**. If part of your writing couldn't be read, it says what was left out, and it doesn't count that part as having no matches.
+
+Search runs on your device. Nothing you search for is sent anywhere.
+
+## Open a result
+
+The first time you open a result, WriMo asks where it should go:
+
+- **{feature.openInContext}:** a Note opens in Context. A chapter passage opens read-only with the paragraphs around it. Choose **{feature.goToInWriting}** to move your manuscript there.
+- **{feature.openInWriting}:** a passage in this Project is selected in your chapter. A Note opens in Notes.
+
+Tick **{feature.rememberChoice}** to skip the question next time. You can change it later in [Settings](settings.mdx). A chapter from another Project always opens in Context.
+
+If the passage changed after you searched, WriMo says so and searches again rather than guess.
